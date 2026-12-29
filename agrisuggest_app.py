@@ -76,7 +76,7 @@ def analyze(data):
     entropy=-sum(q*math.log2(max(q,1e-12)) for _,q in ranked)
     n,pv,k=(float(data[z]) for z in ("N","P","K")); total=n+pv+k
     props=[v/total*100 if total else 0 for v in (n,pv,k)]
-    shi=max(0,min(100,.30*max(0,100-abs(float(data['ph'])-6.5)*32)+.25*max(15,min(100,n/80*100))+.25*max(15,min(100,pv/40*100))+.20*max(15,min(100,k/40*100)))
+    shi=max(0,min(100,.30*max(0,100-abs(float(data['ph'])-6.5)*32)+.25*max(15,min(100,n/80*100))+.25*max(15,min(100,pv/40*100))+.20*max(15,min(100,k/40*100))))
     features=[]
     mu,sd=PROFILES[crop]
     for i,f in enumerate(FEATURES):
