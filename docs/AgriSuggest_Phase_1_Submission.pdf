@@ -1,0 +1,105 @@
+%PDF-1.4
+%AgriSuggest text reconstruction
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3199 >>
+stream
+BT
+/F1 9 Tf
+54 748 Td
+12 TL
+(Python Project - Phase 1 Submission: AgriSuggest) Tj T*
+(TEXT-ONLY RECONSTRUCTION FROM THE PARSED ATTACHMENT CONTENT) Tj T*
+(Not the original PDF; figures and page layout are not reproduced.) Tj T*
+() Tj T*
+(Problem and objectives) Tj T*
+(----------------------) Tj T*
+(The submission frames unsuitable crop selection as a source of yield loss, wasted) Tj T*
+(fertilizer and water, and soil degradation. The proposed sensor-free workflow uses) Tj T*
+(laboratory Soil Health Card values and regional weather inputs.) Tj T*
+() Tj T*
+(Objectives include dataset profiling; Random Forest and XGBoost comparison and weighted) Tj T*
+(blending; soil and climate diagnostics; a FastAPI and database-backed interface; and) Tj T*
+(reproducibility through audit logs and API documentation.) Tj T*
+() Tj T*
+(Research questions and literature review) Tj T*
+(----------------------------------------) Tj T*
+(The five questions cover model comparisons, feature drivers, sensor-free feasibility,) Tj T*
+(explainability and biometeorology, and sensitivity to climate shifts. Search terms) Tj T*
+(include crop recommendation, Random Forest, XGBoost, precision agriculture, explainable) Tj T*
+(AI, and IoT sensor limitations.) Tj T*
+() Tj T*
+(The report compares ten recent papers or review categories and identifies recurring) Tj T*
+(gaps: hardware fragility and cost, opaque single-label recommendations, missing) Tj T*
+(agronomic physics and climate simulation, and a research-to-product deployment gap.) Tj T*
+() Tj T*
+(Proposed architecture) Tj T*
+(---------------------) Tj T*
+(The offline pipeline validates the 2,200-row, 22-crop dataset, stratifies training and) Tj T*
+(testing, fits Random Forest and XGBoost, profiles crop centroids, and serializes model) Tj T*
+(artifacts. The runtime design combines sensor-free inputs, an API, model inference,) Tj T*
+(soil/climate calculations, persistence, and a six-module dashboard.) Tj T*
+() Tj T*
+(The listed technologies are Python, Pandas, scikit-learn, XGBoost, Joblib, NumPy,) Tj T*
+(FastAPI, Uvicorn, Pydantic, PostgreSQL/SQLAlchemy with SQLite fallback, React, Vite,) Tj T*
+(Tailwind, and Lucide icons.) Tj T*
+() Tj T*
+(Prototype status and demonstration) Tj T*
+(----------------------------------) Tj T*
+(The report states approximately 90 percent Phase 1 completion against a 60 percent) Tj T*
+(target. It reports Random Forest at 99.55 percent, XGBoost at 99.09 percent, and the) Tj T*
+(blended ensemble at 99.55 percent. Feature importance is reported highest for rainfall) Tj T*
+(and humidity, followed by potassium and phosphorus.) Tj T*
+() Tj T*
+(The demo checklist covers sensor-free inputs, preset recommendations, top-five rankings,) Tj T*
+(VPD and entropy, soil diagnostics, climate simulation, model metrics, crop encyclopedia,) Tj T*
+(CSV history, retraining, and API docs.) Tj T*
+() Tj T*
+(Phase 2 plans) Tj T*
+(-------------) Tj T*
+(Planned enhancements include cloud PostgreSQL, live Open-Meteo weather, mandi market) Tj T*
+(prices, and user authentication. The report cautions that benchmark results do not) Tj T*
+(guarantee field performance and that the fixed 4:2:1 score can undervalue orchard crops.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 39 >>
+stream
+BT
+/F1 9 Tf
+54 748 Td
+12 TL
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000042 00000 n 
+0000000091 00000 n 
+0000000154 00000 n 
+0000000224 00000 n 
+0000000350 00000 n 
+0000003601 00000 n 
+0000003727 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3816
+%%EOF
