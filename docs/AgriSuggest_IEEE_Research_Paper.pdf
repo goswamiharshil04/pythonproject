@@ -1,0 +1,86 @@
+%PDF-1.4
+%AgriSuggest text reconstruction
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2910 >>
+stream
+BT
+/F1 9 Tf
+54 748 Td
+12 TL
+(AgriSuggest: Research Paper - Text Reconstruction) Tj T*
+(TEXT-ONLY RECONSTRUCTION FROM THE PARSED ATTACHMENT CONTENT) Tj T*
+(Not the original PDF; figures and page layout are not reproduced.) Tj T*
+() Tj T*
+(Abstract and contributions) Tj T*
+(--------------------------) Tj T*
+(AgriSuggest is described as a sensor-free crop recommendation platform that combines) Tj T*
+(Random Forest and XGBoost soft voting \(0.55 and 0.45 weights\) with biometeorological and) Tj T*
+(soil diagnostics. The paper reports 99.55 percent accuracy on a 2,200-row, 22-crop) Tj T*
+(benchmark.) Tj T*
+() Tj T*
+(The listed contributions are Soil Health Card and regional preset inputs; crop) Tj T*
+(classification; Tetens vapor pressure deficit, NPK balance, Soil Health Index, Shannon) Tj T*
+(entropy, centroid explainability, Monte Carlo climate simulation, fertilizer guidance,) Tj T*
+(and persistent prediction history.) Tj T*
+() Tj T*
+(Methodology and system) Tj T*
+(----------------------) Tj T*
+(The seven input features are nitrogen, phosphorus, potassium, temperature, humidity, pH,) Tj T*
+(and rainfall. The paper describes an 80/20 stratified split with 1,760 training and 440) Tj T*
+(test records. Models include Decision Tree, Gaussian Naive Bayes, Random Forest,) Tj T*
+(XGBoost, and the blended ensemble.) Tj T*
+() Tj T*
+(The reported implementation stack includes Python, NumPy, scikit-learn, XGBoost,) Tj T*
+(FastAPI, PostgreSQL with SQLite fallback, and a web dashboard. Bounds are enforced for) Tj T*
+(nutrient, temperature, humidity, pH, and rainfall inputs.) Tj T*
+() Tj T*
+(The VPD uses Tetens saturation vapor pressure. Soil health weights pH at 30 percent, N) Tj T*
+(at 25 percent, P at 25 percent, and K at 20 percent. The climate simulator perturbs) Tj T*
+(temperature, humidity, and rainfall with Gaussian noise.) Tj T*
+() Tj T*
+(Reported results) Tj T*
+(----------------) Tj T*
+(The table reports Decision Tree accuracy 97.95 percent, Gaussian Naive Bayes 99.55) Tj T*
+(percent, XGBoost 99.09 percent, Random Forest 99.55 percent, and ensemble 99.55 percent.) Tj T*
+(The ensemble has 438 correct predictions out of 440, with errors lentil to mothbeans and) Tj T*
+(rice to jute.) Tj T*
+() Tj T*
+(Rainfall and humidity are described as the leading features. Six regional presets are) Tj T*
+(reported to return expected crops. A warming and reduced-rainfall scenario is reported) Tj T*
+(to shift the Indo-Gangetic rice preset toward jute.) Tj T*
+() Tj T*
+(Limitations and future work) Tj T*
+(---------------------------) Tj T*
+(The paper notes the dataset is small and static, does not include soil texture or) Tj T*
+(organic carbon, uses a fixed cereal NPK ratio, manually entered weather, and SQLite in) Tj T*
+(the local demonstration. Proposed work includes live weather, crop-specific nutrient) Tj T*
+(targets, broader field validation, and cloud hosting.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000042 00000 n 
+0000000091 00000 n 
+0000000148 00000 n 
+0000000218 00000 n 
+0000000344 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3306
+%%EOF
